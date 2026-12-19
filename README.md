@@ -1,6 +1,6 @@
 # High-Throughput Event & Webhook Ingestion Gateway Under Traffic Spikes
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Verified, idempotent, back-pressured webhook ingestion: signature checks at the edge, SQS buffering with DLQ, and workers that tolerate duplicates, reordering and poison pills.
 
